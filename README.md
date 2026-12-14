@@ -36,12 +36,4 @@ python -m http.server 8080
 
 ## Current version
 
-**v9.5.2 — 2026-10-22**: expanded from 6 to 10 full leaderboard tabs (added image-editing, 3D generation, voice generation, personal-assistant-agent categories — the latter covering brand-new 2026-10 launches like Claude Duet, Meta Muse, Grok Bot, ChatGPT Dots), added a 13-category "各領域最佳AI快選榜" quickpick tab (its own tab now, not always-on), and extended real background-removed brand logos from the quickpick cards to every leaderboard table row.
-
-## Data freshness
-
-Rankings are manually curated and periodically audited against public sources (roughly monthly; see the in-page header/footer for the latest calibration date). This is a subjective, editorially-curated composite score for personal/team reference — not an official benchmark authority. Treat the underlying benchmark percentages (cited inline) as the ground truth, and the tier placement as one team's opinion.
-
-## License
-
-MIT — see [LICENSE](./LICENSE).
+**v9.9.3 — 2026-12-14**: data refresh — GPT-6.3 Astra, Muse Ember 1.1, Nano Banana 3, Midjourney V9 notes, Hermes Agent 1.0, Ideogram 4.6 Dev licence note. Full history in CHANGELOG.md.

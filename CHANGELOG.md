@@ -6,6 +6,51 @@
 
 ---
 
+## V9.9.3 — 2026-12-14
+
+**LLM：GPT-6.2 Astra→GPT-6.3 Astra、Muse Ember→Muse Ember 1.1；影像：Nano Banana 2.1→Nano Banana 3、Midjourney V8.2→V9（說明更新，分數不動）；Agent：Hermes Agent 1.0；Ideogram 4.6 Dev 授權註記**
+
+詳見 `_稽核紀錄.md` 2026-12-14 段。
+
+---
+
+## V9.9.1~V9.9.2 — 2026-12-01 / 2026-12-07
+
+Ideogram 4.6；MiniMax M4、GLM-5.4 升版（細節見稽核紀錄）。
+
+---
+
+## V9.9.0 — 2026-11-27
+
+**LLM：GPT-6 Astra→GPT-6.2 Astra、GPT-6.1 Sol→GPT-6.2 Sol 升版；新增 Gemini 4 Carbon（11/10 GA）、Gemini 4 Neon（11/18）、Qwen4-Max（原 Qwen3.8 Max）、Meta Muse Ember；影像：MAI-Image-2.7、Seedream 5.5；影片：Gemini Omni 1.2 Flash**
+
+---
+
+## V9.7.0 — 2026-11-09
+
+**影像生成：GPT Image 2.5 升 GPT Image 2.6（baseScore 1360→1385）；影像編輯同名條目改名；LLM：Kimi K3.1 Pro 權重釋出更新授權／pain**
+
+---
+
+## V9.6.1 — 2026-11-07
+
+**影像生成：Midjourney V8.2 條目補人像評價與完整訂閱價**
+
+- feature 補人像面向（美型雜誌感強、寫實精準與跨圖一致性不如 GPT Image，註明來源為主觀測試）。
+- price 補四方案 Fast 時數／Relax／Stealth、年繳8折、額外時數 $4/小時、商用條件（Krater 2026-09-27 查核）。
+- 分數與雷達圖未動。
+
+---
+
+## V9.6.0 — 2026-11-01
+
+**排程月度健檢：LLM 兩項整筆升版**
+
+- GPT-5.6 Terra → GPT-6.1 Terra（1345→1365）；Kimi K3 → Kimi K3.1 Pro（1300→1335，權重11/4前承諾、尚未釋出）。
+- Gemini 4 Carbon 尚未對大眾開放，暫不收錄，詳見 _稽核紀錄.md。
+
+---
+
 ## v9.5.2 — 2026-10-22
 
 **天梯榜表格列也套用去背品牌Logo**
