@@ -6,6 +6,12 @@
 
 ---
 
+## V9.9.4 — 2026-12-14
+
+**外觀改版（資料不變）：亮色 Apple 風、分類 TAB 改 iOS 圖示磚；拿掉右下角服務狀態燈；詳細表格固定欄寬修掉「動態得分」被切；清掉大腦／機器人圖示；刪多餘說明文字。** 功能全保留。亮色版由 _dev\make_light_preview.py 讀 _dev\source_dark_v993.html（深色 V9.9.3 原檔）轉出。
+
+---
+
 ## V9.9.3 — 2026-12-14
 
 **LLM：GPT-6.2 Astra→GPT-6.3 Astra、Muse Ember→Muse Ember 1.1；影像：Nano Banana 2.1→Nano Banana 3、Midjourney V8.2→V9（說明更新，分數不動）；Agent：Hermes Agent 1.0；Ideogram 4.6 Dev 授權註記**
