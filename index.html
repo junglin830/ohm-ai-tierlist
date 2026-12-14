@@ -5,7 +5,7 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>OhmAIRank 歐姆AI天梯榜｜Global AI Leaderboard V9.9.4 - 歐姆學術指導</title>
+    <title>OhmAIRank 歐姆AI天梯榜｜Global AI Leaderboard V9.9.7 - 歐姆學術指導</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -212,6 +212,73 @@ thead tr{background:#fafafc!important;color:var(--ink3)!important}
 .tier-card .tc-feat{color:#424245!important}.tier-card .tc-foot{border-top-color:var(--line)!important}
 .tier-card .tc-price{color:#b25000!important}.tier-card .tc-score{color:var(--blue)!important}
 .tier-empty{color:var(--ink3)!important}
+/* 底部兩張卡並排（原頁的備援 CSS 蓋掉了 lg:grid-cols-3，這裡補回） */
+@media(min-width:1024px){.lg\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.lg\:col-span-1{grid-column:span 1/span 1}.lg\:col-span-2{grid-column:span 2/span 2}}
+/* 下方兩卡：成本預估／論文輸出器 */
+.ohm-sel{max-width:210px;width:210px;background:#fff;border:1px solid #d9d9df;border-radius:9px;padding:6px 8px;font-size:12px;font-weight:700;color:var(--ink);cursor:pointer}
+.ohm-sel:focus{outline:0;border-color:#0a84ff;box-shadow:0 0 0 3px rgba(10,132,255,.2)}
+html[data-theme="dark"] .ohm-sel{background:#1c1c1e;border-color:#48484a;color:#f5f5f7}
+.ohm-tl-h{margin-top:14px;font-size:11px;font-weight:800;letter-spacing:.04em;color:var(--ink3)}
+.ohm-tl{list-style:none;counter-reset:t;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:7px}
+.ohm-tl li{counter-increment:t;position:relative;padding:8px 10px 8px 38px;border-radius:11px;background:rgba(255,255,255,.7);font-size:12.5px;line-height:1.5;color:var(--ink);font-weight:500}
+.ohm-tl li::before{content:counter(t);position:absolute;left:10px;top:50%;transform:translateY(-50%);width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;color:#fff;background:#0a84ff}
+.ohm-th-p .ohm-tl li::before{background:#ff9f0a}
+.ohm-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.ohm-chip{font-size:11px;font-weight:700;padding:3px 10px;border-radius:999px;background:rgba(10,132,255,.12);color:#0a60d6}
+.ohm-th-p .ohm-chip{background:rgba(255,159,10,.16);color:#8a5a00}
+html[data-theme="dark"] .ohm-tl li{background:rgba(255,255,255,.06)}
+html[data-theme="dark"] .ohm-chip{background:rgba(10,132,255,.22);color:#9fd0ff}
+html[data-theme="dark"] .ohm-th-p .ohm-chip{background:rgba(255,159,10,.22);color:#ffcf7a}
+.ohm-thesis-grid>div{display:flex!important;flex-direction:column}
+.ohm-th-p .ohm-tl{flex:1}
+.ohm-th-p .ohm-tl{justify-content:space-evenly}
+.ohm-th-p .ohm-tl li{flex:0 0 auto;padding:16px 12px 16px 40px}
+.ohm-th-p .ohm-chips,.ohm-th-m .ohm-chips{margin-top:auto;padding-top:12px}
+.ohm-cstats{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ohm-cstats div{background:#f5f5f7;border-radius:12px;padding:9px 12px}
+.ohm-cstats b{display:block;font-size:15px;font-weight:800;color:var(--ink);font-family:ui-monospace,Menlo,monospace}
+.ohm-cstats span{font-size:11px;font-weight:600;color:var(--ink3)}
+html[data-theme="dark"] .ohm-cstats div{background:#2c2c2e}
+.neon-card.lg\:col-span-2>div:first-child{flex:1;display:flex;flex-direction:column}
+.neon-card.lg\:col-span-2>div:first-child>.ohm-thesis-grid{flex:1}
+.neon-card.lg\:col-span-1{display:flex;flex-direction:column;gap:14px}
+.neon-card .ohm-ch{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.neon-card .ohm-ch .ohm-ci{width:34px;height:34px;border-radius:11px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:15px;flex:0 0 auto;box-shadow:0 4px 10px rgba(0,0,0,.14)}
+.neon-card .ohm-ch .ohm-ct{font-size:14px;font-weight:800;color:var(--ink);letter-spacing:0;text-transform:none;line-height:1.25}
+.neon-card .ohm-ch .ohm-cs{font-size:11px;font-weight:500;color:var(--ink3);display:block;margin-top:1px}
+.ohm-ci.c-pink{background:linear-gradient(145deg,#ff6b8b,#ff2d55)}
+.ohm-ci.c-blue{background:linear-gradient(145deg,#5ac8fa,#0a84ff)}
+.ohm-crow{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 12px;border-radius:12px;background:#f5f5f7}
+.ohm-crow>span{font-size:12px!important;font-weight:600;color:var(--ink2)!important}
+.ohm-crow input{width:110px!important;background:#fff!important;border:1px solid #d9d9df!important;border-radius:9px!important;padding:6px 8px!important;font-size:13px!important;font-weight:700;color:var(--ink)!important;transition:box-shadow .2s,border-color .2s}
+.ohm-crow input:focus{outline:0;border-color:#0a84ff!important;box-shadow:0 0 0 3px rgba(10,132,255,.2)}
+.ohm-cres{border-radius:16px!important;padding:16px 14px!important;background:linear-gradient(135deg,#eef6ff,#f3eeff)!important;border:1px solid #dbe6ff!important}
+.ohm-cres #calc-cost-result{font-size:30px!important;line-height:1.15;font-weight:800!important;color:#0a60d6!important;letter-spacing:-.02em}
+.ohm-cres #calc-cost-result .block{font-size:11px!important;font-weight:600;color:var(--ink2)!important;margin-bottom:4px!important}
+.ohm-cres #calc-cost-result span{font-size:11px;font-weight:600;color:var(--ink3)!important;letter-spacing:0}
+.ohm-pill{font-size:11px!important;font-weight:700!important;padding:3px 10px!important;border-radius:999px!important}
+.ohm-thesis-grid>div{border-radius:16px!important;padding:16px 16px 18px!important;position:relative;overflow:hidden;border:1px solid transparent!important}
+.ohm-thesis-grid>div::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px}
+.ohm-thesis-grid>div p{font-size:13px!important;line-height:1.75!important;color:var(--ink)!important;margin-top:10px}
+.ohm-th-m{background:#eef6ff!important;border-color:#d4e6ff!important}.ohm-th-m::before{background:#0a84ff}
+.ohm-th-p{background:#fff5e6!important;border-color:#fbe0b4!important}.ohm-th-p::before{background:#ff9f0a}
+.ohm-thesis-grid .ohm-th-tt{font-size:12px!important;font-weight:800!important;font-family:inherit!important}
+.ohm-th-m .ohm-th-tt{color:#0a60d6!important}.ohm-th-p .ohm-th-tt{color:#b25000!important}
+.ohm-th-m .ohm-pill{background:#d4e6ff!important;color:#0a60d6!important}.ohm-th-p .ohm-pill{background:#fbe0b4!important;color:#8a5a00!important}
+.ohm-badge{background:#e8e8ed!important;color:var(--ink2)!important;font-size:11px!important;font-weight:700!important;padding:4px 12px!important;border-radius:999px!important}
+html[data-theme="dark"] .ohm-crow{background:#2c2c2e}
+html[data-theme="dark"] .ohm-crow input{background:#1c1c1e!important;border-color:#48484a!important;color:#f5f5f7!important}
+html[data-theme="dark"] .ohm-cres{background:linear-gradient(135deg,rgba(10,132,255,.16),rgba(175,82,222,.16))!important;border-color:rgba(10,132,255,.3)!important}
+html[data-theme="dark"] .ohm-cres #calc-cost-result{color:#64b5ff!important}
+html[data-theme="dark"] .ohm-th-m{background:rgba(10,132,255,.12)!important;border-color:rgba(10,132,255,.3)!important}
+html[data-theme="dark"] .ohm-th-p{background:rgba(255,159,10,.1)!important;border-color:rgba(255,159,10,.28)!important}
+html[data-theme="dark"] .ohm-th-m .ohm-th-tt{color:#64b5ff!important}html[data-theme="dark"] .ohm-th-p .ohm-th-tt{color:#ffb340!important}
+html[data-theme="dark"] .ohm-th-m .ohm-pill{background:rgba(10,132,255,.25)!important;color:#9fd0ff!important}
+html[data-theme="dark"] .ohm-th-p .ohm-pill{background:rgba(255,159,10,.25)!important;color:#ffcf7a!important}
+html[data-theme="dark"] .ohm-badge{background:#2c2c2e!important;color:#d1d1d6!important}
+/* 縮減底部留白 */
+main.pb-24{padding-bottom:1.25rem!important}
+footer{padding-top:1rem!important;padding-bottom:1.25rem!important}
 /* 頁尾摺疊 */
 footer{border-color:var(--line)!important;color:var(--ink3)!important}
 .ohm-foot{max-width:60rem;margin:0 auto;text-align:left}
@@ -219,7 +286,76 @@ footer{border-color:var(--line)!important;color:var(--ink3)!important}
 .ohm-foot summary::-webkit-details-marker{display:none}
 .ohm-foot p{margin-top:.8rem;line-height:1.7;color:var(--ink3)}
 </style>
-</head>
+
+<style id="ohm-dark">
+html[data-theme="dark"]{color-scheme:dark;--bg:#0b0b0e;--card:#1c1c1e;--ink:#f5f5f7;--ink2:#a1a1a6;--ink3:#8e8e93;--line:rgba(255,255,255,.1);--blue:#0a84ff;--shadow:0 1px 3px rgba(0,0,0,.5),0 10px 30px rgba(0,0,0,.45)}
+html[data-theme="dark"] ::-webkit-scrollbar-thumb{background:#48484a}
+html[data-theme="dark"] header.sticky{background:rgba(22,22,24,.78)!important}
+html[data-theme="dark"] .ohm-ver{background:#2c2c2e}
+html[data-theme="dark"] header .bg-\[\#070c1e\]{background:#2c2c2e!important}
+html[data-theme="dark"] .preset-btn:hover{background:#48484a!important;box-shadow:none}
+html[data-theme="dark"] .border-amber-900\/40{background:rgba(255,159,10,.1)!important;border-color:rgba(255,159,10,.3)!important}
+html[data-theme="dark"] .text-amber-200\/90{color:#ffcf7a!important}
+html[data-theme="dark"] nav>div.bg-\[\#04060d\]{background:var(--card)!important}
+html[data-theme="dark"] .tab-btn:hover{background:#2c2c2e!important}
+html[data-theme="dark"] .tab-btn.tab-active,html[data-theme="dark"] .tab-btn.tab-active.tab-hot{background:color-mix(in srgb,var(--c) 20%,#1c1c1e)!important;box-shadow:inset 0 0 0 2px var(--c),0 6px 18px color-mix(in srgb,var(--c) 30%,transparent)!important}
+html[data-theme="dark"] .text-slate-300{color:#d1d1d6!important}
+html[data-theme="dark"] .text-amber-300,html[data-theme="dark"] .text-amber-400{color:#ffb340!important}
+html[data-theme="dark"] .text-rose-300,html[data-theme="dark"] .text-rose-400{color:#ff6b62!important}
+html[data-theme="dark"] .text-pink-400{color:#ff7ab8!important}
+html[data-theme="dark"] .bg-\[\#070c1e\],html[data-theme="dark"] .bg-slate-950,html[data-theme="dark"] .bg-slate-950\/50,html[data-theme="dark"] .bg-slate-950\/60{background:#26262a!important}
+html[data-theme="dark"] .bg-slate-900,html[data-theme="dark"] .bg-slate-800{background:#2c2c2e!important}
+html[data-theme="dark"] input[type=number]{background:#2c2c2e!important;border-color:#48484a!important}
+html[data-theme="dark"] input[type=range]{background:#48484a!important}
+html[data-theme="dark"] .bg-cyan-950,html[data-theme="dark"] .bg-blue-950{background:rgba(10,132,255,.2)!important}
+html[data-theme="dark"] .bg-blue-950\/20{background:rgba(10,132,255,.1)!important}
+html[data-theme="dark"] .bg-rose-950{background:rgba(255,69,58,.2)!important}
+html[data-theme="dark"] .bg-amber-950{background:rgba(255,159,10,.2)!important}
+html[data-theme="dark"] .border-blue-900\/40{border-color:rgba(10,132,255,.3)!important}
+html[data-theme="dark"] .border-blue-800,html[data-theme="dark"] .border-cyan-800\/40{border-color:rgba(10,132,255,.4)!important}
+html[data-theme="dark"] .border-rose-900\/40{border-color:rgba(255,69,58,.4)!important}
+html[data-theme="dark"] .divide-slate-800\/40>*{border-color:rgba(255,255,255,.07)!important}
+html[data-theme="dark"] .hover\:border-slate-600:hover{border-color:#636366!important;box-shadow:0 2px 12px rgba(0,0,0,.4)}
+html[data-theme="dark"] .hover\:bg-slate-900\/40:hover{background:#26262a!important}
+html[data-theme="dark"] thead tr{background:#232326!important}
+html[data-theme="dark"] .ohm-view-btn{background:#2c2c2e!important}
+html[data-theme="dark"] .ohm-view-btn.on{background:#48484a!important}
+html[data-theme="dark"] .tier-t0{background:rgba(255,204,0,.12)!important;border-color:rgba(255,204,0,.4)!important;color:#ffd60a!important}
+html[data-theme="dark"] .tier-t1{background:rgba(191,90,242,.14)!important;border-color:rgba(191,90,242,.45)!important;color:#d9a3ff!important}
+html[data-theme="dark"] .tier-t2{background:rgba(10,132,255,.14)!important;border-color:rgba(10,132,255,.45)!important;color:#64b5ff!important}
+html[data-theme="dark"] .tier-t3{background:rgba(142,142,147,.14)!important;border-color:rgba(142,142,147,.35)!important;color:#c7c7cc!important}
+html[data-theme="dark"] .tier-card{background:#1c1c1e!important}
+html[data-theme="dark"] .tier-card:hover{border-color:rgba(10,132,255,.6)!important;box-shadow:0 10px 28px rgba(0,0,0,.55)!important}
+html[data-theme="dark"] .tier-card.sel{box-shadow:0 0 0 3px rgba(10,132,255,.35)!important}
+html[data-theme="dark"] .tier-card .tc-feat{color:#d1d1d6!important}
+html[data-theme="dark"] .tier-card .tc-price{color:#ffb340!important}
+html[data-theme="dark"] .bg-slate-300{background:#aeaeb2!important}
+html[data-theme="dark"] .ohm-foot summary,html[data-theme="dark"] .ohm-foot p{color:var(--ink3)}
+/* 日夜開關（V9.9.5 原版） */
+#ohmThemeSwitch{position:relative;flex:0 0 auto;width:66px;height:34px;border:0;padding:0;border-radius:999px;cursor:pointer;overflow:hidden;background:linear-gradient(135deg,#7cc4ff,#d4ecff);box-shadow:inset 0 1px 4px rgba(0,0,0,.18),0 0 0 1px rgba(0,0,0,.05);transition:background .45s ease,box-shadow .45s ease;-webkit-tap-highlight-color:transparent}
+#ohmThemeSwitch::before{content:"";position:absolute;inset:0;opacity:0;transition:opacity .45s;background:radial-gradient(1.5px 1.5px at 14px 9px,#fff,transparent),radial-gradient(1px 1px at 24px 22px,#fff,transparent),radial-gradient(1.5px 1.5px at 38px 8px,#fff,transparent),radial-gradient(1px 1px at 30px 14px,#fff,transparent)}
+#ohmThemeSwitch .ots-knob{position:absolute;top:3px;left:3px;width:28px;height:28px;border-radius:50%;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.28);transition:transform .4s cubic-bezier(.3,1.35,.5,1),background .35s}
+#ohmThemeSwitch i{position:absolute;top:50%;margin-top:-7px;font-size:14px;line-height:14px;z-index:1;transition:opacity .35s,color .35s}
+#ohmThemeSwitch .ots-sun{left:10px;color:#ff9f0a;opacity:1}
+#ohmThemeSwitch .ots-moon{right:10px;color:#fff;opacity:.6}
+#ohmThemeSwitch:focus-visible{outline:3px solid rgba(10,132,255,.5);outline-offset:2px}
+html[data-theme="dark"] #ohmThemeSwitch{background:linear-gradient(135deg,#1b1b3a,#3a3a6e);box-shadow:inset 0 1px 4px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.08)}
+html[data-theme="dark"] #ohmThemeSwitch::before{opacity:1}
+html[data-theme="dark"] #ohmThemeSwitch .ots-knob{transform:translateX(32px);background:#2b2b44}
+html[data-theme="dark"] #ohmThemeSwitch .ots-sun{color:#fff;opacity:.45}
+html[data-theme="dark"] #ohmThemeSwitch .ots-moon{color:#ffe9a8;opacity:1}
+.ohm-hsep{width:1px;height:22px;background:var(--line);margin:0 4px;flex:0 0 auto}
+/* 標題列右側：預設組＋權重按鈕 */
+header .bg-\[\#070c1e\]{padding:3px!important;border-radius:12px!important}
+.preset-btn{font-weight:600!important;padding:6px 14px!important;transition:background .2s,box-shadow .2s,color .2s}
+.preset-btn:active{transform:scale(.97)}
+header button.bg-gradient-to-r{background:#1d1d1f!important;color:#fff!important;border-radius:999px!important;padding:9px 18px!important;box-shadow:0 1px 2px rgba(0,0,0,.2)!important;font-weight:700!important}
+header button.bg-gradient-to-r i{color:#ffcf5a}
+html[data-theme="dark"] header button.bg-gradient-to-r{background:#f5f5f7!important;color:#1d1d1f!important}
+html[data-theme="dark"] header button.bg-gradient-to-r i{color:#b25000}
+html.ohm-switching *,html.ohm-switching *::before,html.ohm-switching *::after{transition:background-color .35s ease,color .35s ease,border-color .35s ease,box-shadow .35s ease!important}
+</style>
+<script>(function(){try{if(localStorage.getItem('ohmTierTheme')==='dark'){document.documentElement.setAttribute('data-theme','dark');}}catch(e){}})();</script></head>
 <body class="min-h-screen">
 
     <header class="border-b border-slate-900 bg-[#010204]/90 backdrop-blur-md sticky top-0 z-50 py-4">
@@ -228,7 +364,7 @@ footer{border-color:var(--line)!important;color:var(--ink3)!important}
                 <h1 class="text-2xl font-black tracking-wider bg-clip-text text-transparent bg-gradient-to-r from-blue-400 via-indigo-400 to-purple-400">
                     <i class="fa-solid fa-square-poll-vertical mr-2"></i>OhmAIRank｜歐姆AI天梯榜
                 </h1>
-                <span class="ohm-ver" title="EVOLUTION V9.9.4 · 2026-12-14 升版GPT-6.3 Astra、Muse Ember 1.1、Nano Banana 3、Midjourney V9；12-07 MiniMax M4、GLM-5.4">V9.9.4 · 2026-12-14</span>
+                <span class="ohm-ver" title="EVOLUTION V9.9.7 · 2026-12-14 升版GPT-6.3 Astra、Muse Ember 1.1、Nano Banana 3、Midjourney V9；12-07 MiniMax M4、GLM-5.4">V9.9.7 · 2026-12-14</span>
             </div>
 
             <div class="flex flex-wrap items-center gap-2">
@@ -240,6 +376,8 @@ footer{border-color:var(--line)!important;color:var(--ink3)!important}
                 <button onclick="applyGoogleWeights()" class="bg-gradient-to-r from-amber-500 to-yellow-500 text-slate-950 text-xs font-black py-2 px-4 rounded-lg transition duration-300 shadow-md flex items-center gap-1.5 cursor-pointer hover:brightness-110">
                     <i class="fa-solid fa-graduation-cap"></i> 綜合權重（性價比優先）
                 </button>
+                <span class="ohm-hsep"></span>
+                <button id="ohmThemeSwitch" type="button" role="switch" aria-checked="false" aria-label="切換日夜模式" title="日間／夜間模式" onclick="ohmToggleTheme()"><span class="ots-knob"></span><i class="fa-solid fa-sun ots-sun"></i><i class="fa-solid fa-moon ots-moon"></i></button>
             </div>
         </div>
     </header>
@@ -557,44 +695,48 @@ footer{border-color:var(--line)!important;color:var(--ink3)!important}
         <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-6">
             <div class="neon-card rounded-2xl p-5 shadow-2xl flex flex-col justify-between lg:col-span-1">
                 <div>
-                    <span class="text-xs font-bold text-pink-400 uppercase tracking-widest block mb-3"><i class="fa-solid fa-calculator mr-1"></i> 專案月度 Token 開銷預估</span>
-                    <div class="space-y-2 mb-3">
-                        <div class="flex justify-between items-center"><span class="text-slate-400 text-[11px]">每日呼叫次數</span><input type="number" id="calc-calls" value="2500" oninput="calculateProjectCost()" class="w-24 bg-slate-900 border border-slate-800 rounded p-1 text-center font-mono text-white text-xs"></div>
-                        <div class="flex justify-between items-center"><span class="text-slate-400 text-[11px]">單次 Input (Tokens)</span><input type="number" id="calc-input" value="6000" oninput="calculateProjectCost()" class="w-24 bg-slate-900 border border-slate-800 rounded p-1 text-center font-mono text-white text-xs"></div>
-                        <div class="flex justify-between items-center"><span class="text-slate-400 text-[11px]">單次 Output (Tokens)</span><input type="number" id="calc-output" value="2000" oninput="calculateProjectCost()" class="w-24 bg-slate-900 border border-slate-800 rounded p-1 text-center font-mono text-white text-xs"></div>
+                    <div class="ohm-ch"><span class="ohm-ci c-pink"><i class="fa-solid fa-calculator"></i></span><div class="ohm-ct">專案月度 Token 開銷預估<span class="ohm-cs">以當前榜首模型費率試算</span></div></div>
+                    <div class="space-y-2 mb-3" style="display:flex;flex-direction:column;gap:8px">
+                        <div class="ohm-crow"><span class="text-slate-400 text-[11px]">計價模型</span><select id="calc-model" onchange="calculateProjectCost()" class="ohm-sel"><option value="auto">自動（當前賽道榜首）</option></select></div>
+                        <div class="ohm-crow"><span class="text-slate-400 text-[11px]">每日呼叫次數</span><input type="number" id="calc-calls" value="2500" oninput="calculateProjectCost()" class="w-24 bg-slate-900 border border-slate-800 rounded p-1 text-center font-mono text-white text-xs"></div>
+                        <div class="ohm-crow"><span class="text-slate-400 text-[11px]">單次 Input (Tokens)</span><input type="number" id="calc-input" value="6000" oninput="calculateProjectCost()" class="w-24 bg-slate-900 border border-slate-800 rounded p-1 text-center font-mono text-white text-xs"></div>
+                        <div class="ohm-crow"><span class="text-slate-400 text-[11px]">單次 Output (Tokens)</span><input type="number" id="calc-output" value="2000" oninput="calculateProjectCost()" class="w-24 bg-slate-900 border border-slate-800 rounded p-1 text-center font-mono text-white text-xs"></div>
                     </div>
                 </div>
-                <div class="p-3 bg-blue-950/20 border border-blue-900/40 rounded-xl text-center">
+                <div class="ohm-cres p-3 bg-blue-950/20 border border-blue-900/40 rounded-xl text-center">
                     <span id="calc-cost-result" class="text-base font-black text-amber-300 font-mono">計算中...</span>
                 </div>
+                <div class="ohm-cstats"><div><b id="calc-daily">-</b><span>日均開銷</span></div><div><b id="calc-per">-</b><span>每次呼叫</span></div><div><b id="calc-tok">-</b><span>月 Token 量</span></div><div><b id="calc-ratio">-</b><span>輸入／輸出比</span></div></div>
             </div>
 
             <div class="neon-card rounded-2xl p-5 shadow-2xl lg:col-span-2 flex flex-col justify-between">
                 <div>
                     <div class="flex justify-between items-center mb-3">
-                        <span class="text-xs font-bold text-cyan-400 uppercase tracking-widest block"><i class="fa-solid fa-graduation-cap mr-1"></i> 學術論文貢獻即時輸出器（5 碩 2 博規格）</span>
-                        <span class="text-[10px] bg-cyan-950 text-cyan-300 px-2 py-0.5 rounded font-bold">歐姆學術指導</span>
+                        <div class="ohm-ch" style="margin-bottom:0"><span class="ohm-ci c-blue"><i class="fa-solid fa-graduation-cap"></i></span><div class="ohm-ct">學術論文貢獻即時輸出器<span class="ohm-cs">5 碩 2 博規格 · 依權重即時生成</span></div></div>
+                        <span class="ohm-badge">歐姆學術指導</span>
                     </div>
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                        <div class="bg-slate-950 p-3 rounded-xl border border-slate-900">
+                    <div class="ohm-thesis-grid grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="ohm-th-m bg-slate-950 p-3 rounded-xl border border-slate-900">
                             <div class="flex justify-between items-center mb-1">
-                                <span class="text-[10px] text-cyan-400 font-mono font-bold block">🎓 碩士學位論文群方向</span>
-                                <span class="text-[9px] bg-cyan-950 text-cyan-400 px-1 rounded">可分拆出 5 篇</span>
+                                <span class="ohm-th-tt text-[10px] text-cyan-400 font-mono font-bold block">🎓 碩士學位論文群方向</span>
+                                <span class="ohm-pill text-[9px] bg-cyan-950 text-cyan-400 px-1 rounded">可分拆出 5 篇</span>
                             </div>
                             <p id="thesis-master" class="text-slate-300 text-[11px] leading-relaxed">載入中...</p>
+                            <div class="ohm-tl-h">可拆分的 5 篇碩士論文</div><ol id="thesis-master-list" class="ohm-tl"></ol>
+                            <div id="thesis-chips" class="ohm-chips"></div>
                         </div>
-                        <div class="bg-slate-950 p-3 rounded-xl border border-slate-900">
+                        <div class="ohm-th-p bg-slate-950 p-3 rounded-xl border border-slate-900">
                             <div class="flex justify-between items-center mb-1">
-                                <span class="text-[10px] text-amber-400 font-mono font-bold block">🎓 博士學位理論突破</span>
-                                <span class="text-[9px] bg-amber-950 text-amber-400 px-1 rounded">可分拆出 2 篇</span>
+                                <span class="ohm-th-tt text-[10px] text-amber-400 font-mono font-bold block">🎓 博士學位理論突破</span>
+                                <span class="ohm-pill text-[9px] bg-amber-950 text-amber-400 px-1 rounded">可分拆出 2 篇</span>
                             </div>
                             <p id="thesis-phd" class="text-slate-300 text-[11px] leading-relaxed">載入中...</p>
+                            <div class="ohm-tl-h">2 篇核心博士理論突破</div><ol id="thesis-phd-list" class="ohm-tl"></ol>
+                            <div class="ohm-chips"><span class="ohm-chip">演化博弈</span><span class="ohm-chip">Nash 均衡</span><span class="ohm-chip">本體範式</span></div>
                         </div>
                     </div>
                 </div>
-                <div class="mt-3 text-[10px] text-slate-500 font-mono text-right" id="current-timestamp">
-                    資料集最後真實資料校準時間：LLM硬核天梯 2026-12-14(GPT-6.3 Astra於12/11發布、Muse Ember 1.1於12/8發布)；2026-12-07(MiniMax M4於12/3發布、GLM-5.4於12/2開放API)；2026-11-27(GPT-6.2 Astra/Sol升版；新增Gemini 4 Carbon/Neon、Qwen4-Max、Meta Muse Ember)；2026-11-10(Claude Fable 5.2升版)；2026-11-09(Kimi K3.1 Pro權重釋出、授權條款更新)；2026-11-01(GPT-6.1 Terra升版、Kimi K3.1 Pro升版；2026-10-18新增Gemini 4 Argon、Claude Haiku 5.5、DeepSeek V4.1 Flash-1017、Meta Muse Wonder家族)；AI Coding Agent軟體 2026-10-18(Artificial Analysis Coding Agent Index v1.5、Cursor Cloud Agent 10月更新；更新範圍與限制見稽核紀錄)；影片生成類 2026-11-27(Gemini Omni 1.2 Flash於11/5 GA)；2026-10-18(Kling 4.0發布、AA T2V v2.1榜更新：Wan 3.0第1、Kling 3.0實測資料)；影像生成類 2026-12-14(Nano Banana 3於12/8發布、Midjourney V9於12/9成為預設、Ideogram 4.6 Dev於12/9釋出非商用開權重)；2026-12-01(Ideogram 4.6於11/19發布，Rapidata連續編輯一致性榜第1)；2026-11-27(MAI-Image-2.7公開預覽、Seedream 5.5發布)；2026-11-09(GPT Image 2.6於11/4發布，AA-Image-T2I v2.1 Sunburst/Flare居第1/2；Midjourney當時最新為V8.2，12/9已升V9)；音樂音效類 2026-10-18(AA-Music-Vocal及Instrumental v1.1；Suno v6領先、Mureka V9.5前列)；通用AI Agent類 2026-12-14(Hermes Agent 1.0於12/8脫離beta)；2026-10-18(OpenClaw v2026.10.4更新及可靠性修正)（類別功能資料已逐一查核；baseScore仍為頁面自訂指數）
-                </div>
+                
             </div>
         </div>
 
@@ -604,7 +746,7 @@ footer{border-color:var(--line)!important;color:var(--ink3)!important}
 
     </main>
 
-    <footer class="text-center py-8 border-t border-slate-900 text-xs text-slate-600"><details class="ohm-foot"><summary>© 2026 OhmAIRank 歐姆AI天梯榜 V9.9.4 · 歐姆學術指導（點開看資料校準紀錄）</summary><p>© 2026 全動態神經矩陣洗牌排序系統 V9.9.4. 歐姆學術指導. LLM硬核天梯依 2026-12-14公開資料校準(GPT-6.3 Astra、Muse Ember 1.1升版；2026-12-07 MiniMax M4、GLM-5.4升版；2026-11-27 GPT-6.2 Astra/Sol升版，新增Gemini 4 Carbon/Neon、Qwen4-Max、Meta Muse Ember；2026-11-10 Claude Fable 5.2升版；Kimi K3.1 Pro權重釋出；2026-11-01 GPT-6.1 Terra、Kimi K3.1 Pro升版；2026-10-18新增Gemini 4 Argon、Claude Haiku 5.5、DeepSeek V4.1 Flash-1017及Meta Muse Wonder家族)；AI Coding Agent軟體依2026-10-18公開資料校準(AA Coding Agent Index v1.5、Cursor Cloud Agent更新；模型+harness分數非產品通用分數)；影片生成類依2026-11-27公開資料校準(Gemini Omni 1.2 Flash、AA T2V v2.1榜更新，Kling 4.0尚無獨立榜分)；影像生成類依2026-12-14公開資料校準(Nano Banana 3、Midjourney V9；2026-12-01 Ideogram 4.6、MAI-Image-2.7、Seedream 5.5、GPT Image 2.6、AA Image T2I v2.1)；音樂音效類依2026-10-18公開資料校準(AA Vocal/Instrumental v1.1及Mureka V9.5)；通用AI Agent類依2026-12-14公開資料校準(Hermes Agent 1.0)；2026-10-18(OpenClaw v2026.10.4)</p></details></footer>
+    <footer class="text-center py-8 border-t border-slate-900 text-xs text-slate-600"><p class="ohm-foot1">© 2026 歐姆AI電腦工作室 · OhmAIRank 歐姆AI天梯榜</p></footer>
 
     <script>
         const leaderboardData = {
@@ -846,13 +988,13 @@ footer{border-color:var(--line)!important;color:var(--ink3)!important}
                                     // 2026-07-04三修:老闆指出「模型都應該包在裡面打分」+「青色外面那圈才是滿分」。
                                 // 改成 max:120(比真實滿分100多留一截margin),100分那圈(index 5)給最鮮明的青色=明確的滿分刻度,
                                 // 120邊界(index 6)只是留白邊距、幾乎看不見,資料絕不會碰到最外緣,不會再有「超過」的錯覺。
-                                const ringColors = ['rgba(0,0,0,0)', 'rgba(0,0,0,.05)', 'rgba(0,0,0,.07)', 'rgba(0,0,0,.09)', 'rgba(0,113,227,.22)', 'rgba(0,113,227,.7)', 'rgba(255,159,10,.35)'];
+                                const ringColors = (document.documentElement.dataset.theme === 'dark') ? ['rgba(0,0,0,0)', 'rgba(255,255,255,.06)', 'rgba(255,255,255,.09)', 'rgba(255,255,255,.12)', 'rgba(10,132,255,.3)', 'rgba(10,132,255,.85)', 'rgba(255,159,10,.4)'] : ['rgba(0,0,0,0)', 'rgba(0,0,0,.05)', 'rgba(0,0,0,.07)', 'rgba(0,0,0,.09)', 'rgba(0,113,227,.22)', 'rgba(0,113,227,.7)', 'rgba(255,159,10,.35)'];
                                     return ringColors[context.index] ?? 'rgba(255,255,255,.04)';
                                 },
                                 lineWidth: (context) => ([0, 1, 1, 1.2, 2, 3, 1.6][context.index] ?? 1)
                             },
-                            angleLines: { color: 'rgba(0, 0, 0, 0.08)' },
-                            pointLabels: { color: '#1d1d1f', font: { size: 12, weight: '700' } }
+                            angleLines: { color: (document.documentElement.dataset.theme === 'dark') ? 'rgba(255,255,255,0.14)' : 'rgba(0, 0, 0, 0.08)' },
+                            pointLabels: { color: (document.documentElement.dataset.theme === 'dark') ? '#f5f5f7' : '#1d1d1f', font: { size: 12, weight: '700' } }
                         }
                     }
                 }
@@ -908,6 +1050,12 @@ footer{border-color:var(--line)!important;color:var(--ink3)!important}
             const speed = document.getElementById('weight-speed').value;
             document.getElementById('thesis-master').innerText = `《基於動態多準則洗牌演算法與非線性權重調配 [L:${logic}% / S:${speed}%] 之異質大模型整合引擎研究》，可拆解派生出 5 篇完整碩士學位論文。`;
             document.getElementById('thesis-phd').innerText = `《跨模態智慧體在動態邊際算力開銷下的演化博弈與 Nash 均衡評測本體範式》，內含 2 篇核心博士理論突破。`;
+            const _price = document.getElementById('weight-price').value;
+            const _ml = ['動態權重洗牌演算法之收斂性與穩定度分析','邏輯推理 L:'+logic+'% 對榜單排序之敏感度研究','速度加成 S:'+speed+'% 與使用者體感延遲之關聯','高價模型扣分 '+_price+' 分之性價比校準機制','異質大模型整合引擎之跨賽道一致性評測'];
+            const _pl = ['多智慧體在邊際算力成本下的演化穩定策略','評測本體範式之 Nash 均衡存在性與唯一性證明'];
+            document.getElementById('thesis-master-list').innerHTML = _ml.map(t=>'<li>'+t+'</li>').join('');
+            document.getElementById('thesis-phd-list').innerHTML = _pl.map(t=>'<li>'+t+'</li>').join('');
+            document.getElementById('thesis-chips').innerHTML = '<span class="ohm-chip">L '+logic+'%</span><span class="ohm-chip">S '+speed+'%</span><span class="ohm-chip">P -'+_price+'</span>';
         }
 
         function calculateProjectCost() {
@@ -915,18 +1063,29 @@ footer{border-color:var(--line)!important;color:var(--ink3)!important}
             const inputTokens = parseInt(document.getElementById('calc-input').value) || 0;
             const outputTokens = parseInt(document.getElementById('calc-output').value) || 0;
 
-            const topModel = currentItems()[0];
-            let inRate = 5; let outRate = 25;
-
-            if (topModel && topModel.price && topModel.price.includes('I:$')) {
-                const parts = topModel.price.split('/');
-                inRate = parseFloat(parts[0].replace('I:$', '')) || 5;
-                outRate = parseFloat((parts[1]||'').replace('O:$', '')) || 25;
+            const _rates = (m)=>{ if(!m||!m.price) return null; const a=m.price.match(/I:\$\s*([\d.]+)/), b=m.price.match(/[O0]:\$\s*([\d.]+)/); return (a&&b)?{i:parseFloat(a[1]),o:parseFloat(b[1])}:null; };
+            const _sel = document.getElementById('calc-model');
+            if (_sel && _sel.options.length === 1) {
+                const seen = {};
+                Object.keys(leaderboardData).forEach(k=>leaderboardData[k].items.forEach(m=>{ const r=_rates(m); if(r && !seen[m.name]){ seen[m.name]=1; const o=document.createElement('option'); o.value=m.name; o.textContent=m.name+' · $'+r.i+' / $'+r.o; _sel.appendChild(o);} }));
             }
+            let topModel = currentItems()[0];
+            let _auto = true;
+            if (_sel && _sel.value !== 'auto') {
+                Object.keys(leaderboardData).forEach(k=>leaderboardData[k].items.forEach(m=>{ if(m.name===_sel.value) topModel=m; }));
+                _auto = false;
+            }
+            let inRate = 5; let outRate = 25;
+            const _r = _rates(topModel);
+            if (_r) { inRate = _r.i; outRate = _r.o; }
 
             const total = parseFloat((((calls * inputTokens * 30) * (inRate / 1000000)) + ((calls * outputTokens * 30) * (outRate / 1000000))).toFixed(2));
-            const note = (topModel && topModel.price && topModel.price.includes('I:$')) ? '' : '<span class="text-[9px] text-slate-600 block">(此賽道榜首非按 token 計價，以下用 Opus 4.8 費率示意)</span>';
-            document.getElementById('calc-cost-result').innerHTML = `<span class="text-[10px] text-slate-500 block mb-0.5">當前榜首模型預估開銷</span>$${total.toLocaleString()} <span class="text-[10px] text-slate-500">USD/月</span>${note}`;
+            const note = _r ? '' : '';
+            document.getElementById('calc-daily').innerText='$'+(total/30).toLocaleString(undefined,{maximumFractionDigits:0});
+            document.getElementById('calc-per').innerText=calls?'$'+(total/30/calls).toFixed(4):'-';
+            document.getElementById('calc-tok').innerText=((calls*(inputTokens+outputTokens)*30)/1e6).toLocaleString(undefined,{maximumFractionDigits:0})+' M';
+            document.getElementById('calc-ratio').innerText=outputTokens?(inputTokens/outputTokens).toFixed(1)+' : 1':'-';
+            document.getElementById('calc-cost-result').innerHTML = `<span class="text-[10px] text-slate-500 block mb-0.5">${_auto?'自動・榜首 ':''}${topModel?topModel.name:''}${_r?'':'（無 token 費率，以 $5/$25 示意）'}</span>$${total.toLocaleString()} <span class="text-[10px] text-slate-500">USD/月</span>${note}`;
         }
 
         function toggleModelSelection(modelName) {
@@ -1097,5 +1256,19 @@ footer{border-color:var(--line)!important;color:var(--ink3)!important}
         };
     </script>
 
-<script>(function(){var _s=switchTab;switchTab=function(t){_s(t);var b=document.getElementById('tab-'+t);if(b&&b.scrollIntoView){try{b.scrollIntoView({inline:'center',block:'nearest',behavior:'smooth'});}catch(e){}}};})();</script></body>
+<script>
+function ohmApplyTheme(dark){
+  var r=document.documentElement;
+  if(dark){r.setAttribute('data-theme','dark');}else{r.removeAttribute('data-theme');}
+  var b=document.getElementById('ohmThemeSwitch'); if(b){b.setAttribute('aria-checked',dark?'true':'false');}
+  try{localStorage.setItem('ohmTierTheme',dark?'dark':'light');}catch(e){}
+}
+function ohmToggleTheme(){
+  var r=document.documentElement; r.classList.add('ohm-switching');
+  ohmApplyTheme(r.getAttribute('data-theme')!=='dark');
+  if(typeof renderRadarChart==='function'){try{renderRadarChart();}catch(e){}}
+  setTimeout(function(){r.classList.remove('ohm-switching');},450);
+}
+(function(){var b=document.getElementById('ohmThemeSwitch'); if(b){b.setAttribute('aria-checked',document.documentElement.getAttribute('data-theme')==='dark'?'true':'false');}})();
+</script><script>(function(){var _s=switchTab;switchTab=function(t){_s(t);var b=document.getElementById('tab-'+t);if(b&&b.scrollIntoView){try{b.scrollIntoView({inline:'center',block:'nearest',behavior:'smooth'});}catch(e){}}};})();</script></body>
 </html>

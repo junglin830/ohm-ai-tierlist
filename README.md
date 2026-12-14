@@ -36,4 +36,4 @@ python -m http.server 8080
 
 ## Current version
 
-**v9.9.4 — 2026-12-14**: visual redesign — light Apple-style UI, iOS-style category tabs, fixed-width table (score column no longer clipped); data unchanged. **v9.9.3 — 2026-12-14**: data refresh — GPT-6.3 Astra, Muse Ember 1.1, Nano Banana 3, Midjourney V9 notes, Hermes Agent 1.0, Ideogram 4.6 Dev licence note. Full history in CHANGELOG.md.
+**v9.9.7 — 2026-12-14**: day/night theme switch, refreshed header layout, redesigned cost estimator (selectable pricing model, auto-follows the track leader) and thesis cards; footer simplified. **v9.9.4 — 2026-12-14**: visual redesign — light Apple-style UI, iOS-style category tabs, fixed-width table (score column no longer clipped); data unchanged. **v9.9.3 — 2026-12-14**: data refresh — GPT-6.3 Astra, Muse Ember 1.1, Nano Banana 3, Midjourney V9 notes, Hermes Agent 1.0, Ideogram 4.6 Dev licence note. Full history in CHANGELOG.md.
